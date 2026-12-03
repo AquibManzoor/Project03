@@ -4,10 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+
+
+    
 </head>
 <body>
     <p id="demo">Hello, World!</p>
-    <div id="myDiv" style="width: 100px; height: 100px; background-color: lightblue;"></div>
-    
+    <p> we are creating our own website</p>
+    <button onclick="changeText()">Click Me</button>
+    <script>
+        function changeText() {
+            document.getElementById("demo").innerHTML = "You clicked the button!";
+        }
+    </script>
+>>>>>>> hotfix/ui
 </body>
 </html>
